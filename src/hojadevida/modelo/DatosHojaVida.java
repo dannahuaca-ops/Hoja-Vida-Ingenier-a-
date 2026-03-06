@@ -7,14 +7,16 @@ public class DatosHojaVida {
 
     // ========== PERSONALIZA TUS DATOS AQUÍ ==========
     private String nombre = "Tu Nombre Completo";
-    private String titulo = "Estudiante de Estructura de Datos";
-    private String ciudad = "Ciudad, País";
-    private String telefono = "+57 XXX XXX XXXX";
-    private String email = "tu@email.com";
-    private String github = "github.com/tu-usuario";
+    private String titulo = "Imgeniero informatica";
+    private String ciudad = "Popayan, Cauca, Colombia";
+    private String telefono = "+57 3135982918";
+    private String email = "dannahuaca@unimayor.edu.co";
+    private String github = "github.com/IsabelaRamirez";
+    //==============================================================
     private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
     private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
+    //=====================================================================================================
     private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
     private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
     private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
