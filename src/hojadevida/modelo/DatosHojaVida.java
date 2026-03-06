@@ -13,9 +13,9 @@ public class DatosHojaVida {
     private String email = "dannahuaca@unimayor.edu.co";
     private String github = "github.com/IsabelaRamirez";
     //==============================================================
-    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación", "Estructura de Datos"};
-    private String[] habilidadesBlandas = {"Trabajo en equipo", "Comunicación", "Resolución de problemas"};
-    private String idiomas = "Español - Nativo\nEnglish - Básico (B2)";
+    private String[] habilidadesTecnicas = {"Java", "Git y GitHub", "Programación orientada a objetos", "Estructura de Datos"};
+    private String[] habilidadesBlandas = {"Trabajo en equipo y solucion de problemas", "Comunicación acertiva", "logica de programacion"};
+    private String idiomas = "Español - Nativo\nEnglish - Básico (B2), italiano/n aleman /n nasa";
     //=====================================================================================================
     private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
     private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
