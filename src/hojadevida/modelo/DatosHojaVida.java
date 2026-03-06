@@ -17,11 +17,11 @@ public class DatosHojaVida {
     private String[] habilidadesBlandas = {"Trabajo en equipo y solucion de problemas", "Comunicación acertiva", "logica de programacion"};
     private String idiomas = "Español - Nativo\nEnglish - Básico (B2), italiano/n aleman /n nasa";
     //=====================================================================================================
-    private String perfil = "Escribe aquí 2-3 oraciones sobre ti, tus intereses y objetivos profesionales.";
-    private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
-    private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
+    private String perfil = "estudiante de Unimayor";
+    private String experiencia = "2024-2025\n[ESTUDIANTE] - [UNIMAYOR]\n[POPAYAN]";
+    private String educacion = "2020-2025\n[Ingenieria Informatica] - [UNIMAYOR]\n[Popayan]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
-    private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
+    private String proyectos = "• [Amiri] - [proyecto tecnologico]";
     // =================================================
 
     public String getNombre() { return nombre; }
